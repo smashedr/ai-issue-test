@@ -23,8 +23,8 @@ jobs:
       - name: "AI Issue"
         uses: cssnr/ai-issue-action@v1
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GOOGLE_GENERATIVE_AI_API_KEY: ${{ secrets.GOOGLE_GENERATIVE_AI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         with:
           model: ${{ vars.AI_ISSUE_MODEL }}
           #model: gemini-3.8-flash
